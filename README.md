@@ -86,3 +86,6 @@ eas build --platform android --profile preview
 # Instalar en iPhone con cable (Solo 7 días)
 npx expo run:ios --device
 ```
+
+<img width="406" height="866" alt="Captura de Tela 2026-05-07 às 23 55 08" src="https://github.com/user-attachments/assets/b3f5d903-4e11-48c7-aa03-5c0b716bf0a3" />
+
